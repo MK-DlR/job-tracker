@@ -233,7 +233,6 @@ Project Link: [Repository](https://github.com/MK-DlR/job-tracker) & [Live Demo](
 
 ## Acknowledgements
 
-- [Font Awesome](https://fontawesome.com/)
 - [Home Office Icon](https://icons8.com/icon/qpWwjSfQST18/home-office) by [Icons8](https://icons8.com/)
 - [Favicon Converter](https://favicon.io/favicon-converter/)
 - [Othneil Drew's Best README Template](https://github.com/othneildrew/Best-README-Template)
