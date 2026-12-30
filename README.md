@@ -118,20 +118,13 @@ To get a local copy up and running, follow these steps.
       postgresql://username:password@host/database?sslmode=require
       ```
 4. Set up environment variables<br />
-   Create `.env` files in both `apps/api` and `packages/database`, each containing:
-
-   ```text
-   DATABASE_URL=postgresql://username:password@localhost:5432/job-tracker
+   From the root `job-tracker` folder:
+   ```sh
+   cp apps/api/.env.example apps/api/.env
+   cp packages/database/.env.example packages/database/.env
+   cp apps/web/.env.example apps/web/.env
    ```
-
-   (swap in your local Postgres credentials, or a Neon connection string)
-
-   Create `apps/web/.env`:
-
-   ```js
-   VITE_API_URL=http://localhost:3000
-   ```
-
+   Open `apps/api/.env` and `packages/database/.env` and fill in your `DATABASE_URL` (from Neon or your local PostgreSQL database).
 5. Set up the database
    ```sh
    cd packages/database
