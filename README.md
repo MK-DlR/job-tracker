@@ -104,11 +104,11 @@ To get a local copy up and running, follow these steps.
    git clone https://github.com/MK-DlR/job-tracker.git
    cd job-tracker
    ```
-2. Install NPM packages
+2. Install dependencies
    ```sh
    npm install
    ```
-3. Set up environment variables
+3. Set up environment variables<br />
    Create .env files in both apps/api and packages/database, each containing:
 
    ```text
@@ -130,16 +130,17 @@ To get a local copy up and running, follow these steps.
    npx prisma generate
    cd ../..
    ```
-5. Start the application
+5. Start the application<br />
+   Backend (from the root `job-tracker` folder):
    ```sh
    npm run dev
    ```
-   This starts the API server along with watch-mode builds for the shared packages.
-6. In a separate terminal, start the frontend
+   This starts the API server along with watch-mode builds for the shared packages.<br />
+   Frontend (from the root `job-tracker` folder, in a separate terminal):
    ```sh
    npm run dev -w apps/web
    ```
-7. Open the app at `http://localhost:5173`
+6. Open the app at `http://localhost:5173`
 
 ### Notes
 
