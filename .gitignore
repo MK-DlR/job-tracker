@@ -12,6 +12,7 @@ dist/
 
 # Database backups
 *.sql
+!packages/database/prisma/migrations/**/*.sql
 
 # Editor
 .vscode/*
