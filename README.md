@@ -109,7 +109,7 @@ To get a local copy up and running, follow these steps.
    npm install
    ```
 3. Set up environment variables<br />
-   Create .env files in both apps/api and packages/database, each containing:
+   Create `.env` files in both `apps/api` and `packages/database`, each containing:
 
    ```text
    DATABASE_URL=postgresql://username:password@localhost:5432/job-tracker
@@ -117,7 +117,7 @@ To get a local copy up and running, follow these steps.
 
    (swap in your local Postgres credentials, or a Neon connection string)
 
-   Create apps/web/.env:
+   Create `apps/web/.env`:
 
    ```js
    VITE_API_URL=http://localhost:3000
