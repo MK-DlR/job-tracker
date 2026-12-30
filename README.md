@@ -95,7 +95,7 @@ To get a local copy up and running, follow these steps.
 
 - Node.js (recommended v22+)
 - npm
-- PostgreSQL (local instance, or a [Neon](https://neon.com/) account - free tier works)
+- PostgreSQL (local instance, or a [Neon](https://neon.tech) account - free tier works)
 
 ### Installation
 
@@ -108,7 +108,16 @@ To get a local copy up and running, follow these steps.
    ```sh
    npm install
    ```
-3. Set up environment variables<br />
+3. Create a Neon database<br />
+   Skip this step if you already have a local PostgreSQL database.
+   1. Sign up for a free account at https://neon.tech
+   2. Create a new project
+   3. Open the project dashboard and copy the PostgreSQL connection string
+   4. The connection string should look similar to:
+      ```text
+      postgresql://username:password@host/database?sslmode=require
+      ```
+4. Set up environment variables<br />
    Create `.env` files in both `apps/api` and `packages/database`, each containing:
 
    ```text
@@ -123,14 +132,14 @@ To get a local copy up and running, follow these steps.
    VITE_API_URL=http://localhost:3000
    ```
 
-4. Set up the database
+5. Set up the database
    ```sh
    cd packages/database
    npx prisma migrate dev
    npx prisma generate
    cd ../..
    ```
-5. Start the application<br />
+6. Start the application<br />
    Backend (from the root `job-tracker` folder):
    ```sh
    npm run dev
@@ -140,7 +149,7 @@ To get a local copy up and running, follow these steps.
    ```sh
    npm run dev -w apps/web
    ```
-6. Open the app at `http://localhost:5173`
+7. Open the app at `http://localhost:5173`
 
 ### Notes
 
